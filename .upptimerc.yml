@@ -44,8 +44,6 @@ sites:
     url: http://dentist.gudasoft.com/
   - name: DGD
     url: http://dgd.gudasoft.com/    
-  - name: rezovo
-    url: http://rezovo.net/
   - name: negociant
     url: https://negociant.bg/
   
